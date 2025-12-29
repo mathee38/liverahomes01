@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIVERA HOMES & 3D CREATIONS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root{
+            --primary:#0b1f3a; 
+            --secondary:#ffffff; 
+            --accent:#6b7280; 
+        }
+        body { font-family: 'Poppins', sans-serif; color: #333; line-height: 1.6; scroll-behavior:smooth; }
+        nav { position: fixed; top: 0; width: 100%; background: var(--primary); padding: 10px 0; z-index: 1000; }
+        nav ul { display: flex; justify-content: center; align-items: center; list-style: none; }
+        nav ul li { margin: 0 15px; }
+        nav ul li a { color: var(--secondary); text-decoration: none; font-weight: 500; }
+        header { background: linear-gradient(rgba(11,31,58,0.9), rgba(11,31,58,0.9)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e'); background-size: cover; background-position: center; height: 90vh; color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; animation: fadeIn 1.2s ease; }
+        @keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1;} }
+        header h1 { font-size: 3rem; font-weight: 700; }
+        header p { margin: 20px 0; font-size: 1.1rem; }
+        .btn { background: var(--accent); color: #fff; padding: 12px 30px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: 0.3s; border:none; cursor:pointer; }
+        .btn:hover { background: #4b5563; }
+        section { padding: 90px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.2rem; color: var(--primary); }
+        .about, .services, .projects, .contact { background: #f9f9f9; }
+        .services-grid, .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+        .card { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: 0.4s; animation: fadeIn 1s ease; }
+        .card:hover { transform: translateY(-8px); }
+        footer { background: var(--primary); color: #fff; text-align: center; padding: 20px; }
+        .whatsapp { position: fixed; bottom: 25px; right: 25px; background: #25D366; color: #fff; padding: 15px 18px; border-radius: 50%; font-size: 22px; text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+        .logo { height: 45px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><img src="LIVERA-LOGO-WHITE.png" alt="LIVERA HOMES & 3D CREATIONS" class="logo"></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <h1>LIVERA HOMES & 3D CREATIONS</h1>
+    <p>Professional Architectural Design | 3D Visualizations | Project Consultation</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+</header>
+
+<section id="about" class="about">
+    <div class="section-title">
+        <h2>About Us</h2>
+    </div>
+    <p style="max-width:900px; margin:auto; text-align:center;">LIVERA HOMES & 3D CREATIONS is a trusted architectural service provider specializing in residential, commercial, and hospitality projects. We focus on creative design solutions that balance beauty, functionality, and budget, delivering high-quality results from concept to completion.</p>
+</section>
+
+<section id="services" class="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+    </div>
+    <div class="services-grid">
+        <div class="card"><h3>Architectural Design</h3><p>Concept designs, 2D drawings, and realistic 3D visualizations.</p></div>
+        <div class="card"><h3>Planning & Approvals</h3><p>Local authority submissions and approval support.</p></div>
+        <div class="card"><h3>Residential Projects</h3><p>Houses, renovations, and extensions.</p></div>
+        <div class="card"><h3>Commercial Projects</h3><p>Offices, shops, hotels, and mixed-use buildings.</p></div>
+        <div class="card"><h3>Interior Design</h3><p>Space planning and interior design concepts.</p></div>
+        <div class="card"><h3>Project Consultation</h3><p>Design guidance and technical advice.</p></div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <div class="section-title">
+        <h2>Our Projects</h2>
+    </div>
+    <div class="projects-grid">
+        <div class="card">Residential Houses</div>
+        <div class="card">Commercial Buildings</div>
+        <div class="card">Tourist Hotels & Guest Houses</div>
+        <div class="card">Renovations & Remodeling</div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="section-title">
+        <h2>Contact Us</h2>
+    </div>
+    <div class="contact-info" style="max-width:600px;margin:auto;">
+        <p><strong>Phone / WhatsApp:</strong> 076 328 1751</p>
+        <p><strong>Email:</strong> liverahomesdcretions@gmail.com</p>
+        <p><strong>Location:</strong> Chilaw</p>
+        <br>
+        <form action="https://formsubmit.co/liverahomesdcretions@gmail.com" method="POST" class="card">
+            <input type="hidden" name="_subject" value="New Inquiry - LIVERA HOMES">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:12px;margin-bottom:10px;">
+            <input type="email" name="email" placeholder="Your Email" required style="width:100%;padding:12px;margin-bottom:10px;">
+            <textarea name="message" placeholder="Your Message" required style="width:100%;padding:12px;height:120px;margin-bottom:15px;"></textarea>
+            <button type="submit" class="btn" style="width:100%;">Send Inquiry</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 LIVERA HOMES & 3D CREATIONS. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/94763281751" target="_blank">💬</a>
+
+</body>
+</html>
